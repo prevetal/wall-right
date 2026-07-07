@@ -93,6 +93,12 @@
 
             .btn
             {
+                &.mob_menu_btn
+                {
+                    display: inline-block;
+                }
+
+
                 .icon
                 {
                     .search_btn &,

@@ -83,6 +83,12 @@
 							<a href="/" class="btn cart_btn">
 								<svg class="icon"><use xlink:href="images/sprite.svg#ic_cart"></use></svg>
 							</a>
+
+							<button class="btn mob_menu_btn" popovertarget="mob_menu_modal">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_menu"></use></svg>
+
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_close"></use></svg>
+							</button>
 						</div>
 
 						<button class="calc_btn">
@@ -90,6 +96,41 @@
 						</button>
 					</div>
 				</header>
+
+
+				<section class="mob_menu_modal" id="mob_menu_modal" popover>
+					<div class="menu">
+						<div class="item">
+							<a href="/">
+								<span>Каталог</span>
+							</a>
+						</div>
+
+						<div class="item">
+							<a href="/">
+								<span>О бренде</span>
+							</a>
+						</div>
+
+						<div class="item">
+							<a href="/">
+								<span>Дизайнерам</span>
+							</a>
+						</div>
+
+						<div class="item">
+							<a href="/">
+								<span>Контакты</span>
+
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+							</a>
+						</div>
+					</div>
+
+					<button class="calc_btn" data-modal="feedback_modal" data-open-modal>
+						<span>Расчитать</span>
+					</button>
+				</section>
 
 
 				<section class="first_section">

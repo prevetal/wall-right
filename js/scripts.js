@@ -51,6 +51,12 @@ document.addEventListener('DOMContentLoaded', function() {
 	})
 
 
+	// Popover
+	document.querySelectorAll('[popover]').forEach(el => {
+		el.addEventListener('toggle', e => document.querySelector(`[popovertarget="${el.id}"]`)?.classList.toggle('active', e.newState === 'open'))
+	})
+
+
 	// Dialog
 	$(document).on('click', '[data-open-modal]', function() {
 		const id = $(this).data('modal')
