@@ -1,0 +1,501 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --font_size_title_xl: 64px;
+        --font_size_title_l: 52px;
+        --font_size_title: 40px;
+        --font_size_title_s: 28px;
+        --block_padding_xxl: 48px;
+        --block_padding_xl: 40px;
+        --block_padding_l: 32px;
+        --block_padding: 28px;
+        --block_padding_s: 24px;
+        --outside_gap_l: 80px;
+        --outside_gap: 68px;
+    }
+
+
+    .swiper-horizontal
+    {
+        .swiper-button-next
+        {
+            right: calc(320px + var(--block_padding) + var(--swiper-navigation-sides-offset));
+        }
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        &:before
+        {
+            position: absolute;
+            top: 0;
+            right: 0;
+
+            width: 64px;
+
+            content: '';
+            z-index: 1;
+            pointer-events: none;
+
+            border-top: 16px solid var(--primary_color);
+            border-right: 16px solid var(--primary_color);
+
+            aspect-ratio: 1 / 1;
+        }
+
+
+        &.absolute
+        {
+            &:before
+            {
+                border-color: var(--light_color);
+            }
+        }
+
+
+        .logo
+        {
+            gap: var(--inner_gap_xs);
+
+
+            img
+            {
+                width: 107px;
+                height: 52px;
+            }
+        }
+
+
+        .menu
+        {
+            display: none;
+        }
+
+
+        .btns
+        {
+            gap: var(--inner_gap_l);
+
+            margin-right: var(--inner_gap_l);
+
+
+            .btn
+            {
+                .icon
+                {
+                    .search_btn &,
+                    .search_btn & img
+                    {
+                        width: 20px;
+                        height: 19px;
+                    }
+
+
+                    .cart_btn &,
+                    .cart_btn & img
+                    {
+                        width: 30px;
+                        height: 22px;
+                    }
+                }
+            }
+        }
+
+
+        .calc_btn
+        {
+            display: none;
+        }
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        .page_title
+        {
+            font-size: 36px;
+        }
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head
+    {
+        .title
+        {
+            font-size: 36px;
+        }
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block
+    {
+        .gallery
+        {
+            .item
+            {
+                img
+                {
+                    height: 280px;
+                }
+            }
+        }
+
+
+        .slider_info
+        {
+            .swiper-slide
+            {
+                .image
+                {
+                    width: calc(100% - 320px - var(--block_padding));
+                }
+
+
+                .info
+                {
+                    width: 320px;
+                }
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        About block
+    -----------------*/
+    .about_block
+    {
+        .data
+        {
+            .info
+            {
+                .sub_title
+                {
+                    font-size: var(--font_size_l);
+                }
+            }
+        }
+
+
+        .link
+        {
+            height: 168px;
+        }
+    }
+
+
+
+    /*------------------
+        Action block
+    ------------------*/
+    .action_block
+    {
+        .block_head
+        {
+            max-width: calc(100% - 400px - var(--block_padding_xxl));
+        }
+
+
+        .form
+        {
+            width: 400px;
+        }
+    }
+
+
+
+    /*--------------
+        Products
+    --------------*/
+    .products
+    {
+        .grid_row
+        {
+            --items_per_line: 3;
+        }
+    }
+
+
+
+    /*--------------
+        Articles
+    --------------*/
+    .articles
+    {
+        .categories
+        {
+            margin-bottom: var(--inner_gap_xl);
+        }
+
+
+        .article
+        {
+            gap: var(--inner_gap_s);
+
+
+            .name
+            {
+                font-size: var(--font_size_s);
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Product info
+    ------------------*/
+    .product_info
+    {
+        .image
+        {
+            width: calc(100% - 410px);
+        }
+
+
+        .data
+        {
+            width: 382px;
+        }
+
+
+        .buy
+        {
+            position: relative;
+
+            gap: var(--inner_gap_l);
+
+            width: 100%;
+        }
+
+
+        .product_name
+        {
+            font-size: 36px;
+        }
+
+
+        .amount_wrap
+        {
+            .price
+            {
+                width: auto;
+                margin-right: var(--inner_gap_l);
+                margin-bottom: 0;
+            }
+        }
+
+
+        .buy_btn
+        {
+            position: absolute;
+            right: var(--block_padding);
+            bottom: var(--block_padding);
+
+            width: 240px;
+            max-width: 100%;
+            height: 48px;
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .grid_row
+        {
+            --items_per_line: 3;
+            --gap_y: var(--block_padding_xxl);
+        }
+    }
+
+
+
+    /*-------------------------
+        Product description
+    -------------------------*/
+    .product_description
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+            --gap_x: var(--inner_gap_l);
+            --gap_y: var(--inner_gap_xl);
+        }
+
+
+        .text_block
+        {
+            --width_multiplier: 2;
+        }
+    }
+
+
+
+    /*------------
+        Series
+    ------------*/
+    .series
+    {
+        .item
+        {
+            .type,
+            .name
+            {
+                font-size: var(--font_size);
+            }
+        }
+    }
+
+
+
+    /*-----------------------
+        Flexible ceramics
+    -----------------------*/
+    .flexible_ceramics
+    {
+        .files
+        {
+            .file
+            {
+                .icon
+                {
+                    img
+                    {
+                        width: 40px;
+                        height: 52px;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        Application
+    -----------------*/
+    .application
+    {
+        .block_head
+        {
+            .title
+            {
+                font-size: 88px;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .catalog
+        {
+            width: calc(100% - 355px - var(--block_padding_xxl));
+        }
+
+
+        .links
+        {
+            width: 100%;
+            margin-top: var(--block_padding_xl);
+
+
+            .items
+            {
+                align-content: flex-start;
+                align-items: flex-start;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: var(--block_padding_xl);
+            }
+        }
+
+
+        .official_dealer
+        {
+            align-content: flex-start;
+            align-items: flex-start;
+            flex-direction: column;
+            gap: var(--inner_gap_xs);
+
+
+            .image
+            {
+                margin-bottom: 0;
+            }
+        }
+
+
+        .legal
+        {
+            gap: var(--block_padding);
+        }
+
+
+        .socials
+        {
+            a
+            {
+                width: 40px;
+
+
+                .icon
+                {
+                    .vk_link &
+                    {
+                        width: 24px;
+                        height: 14px;
+                    }
+
+
+                    .youtube_link &
+                    {
+                        width: 15px;
+                        height: 18px;
+                    }
+
+
+                    .pinterest_link &
+                    {
+                        width: 24px;
+                        height: 23px;
+                    }
+                }
+            }
+        }
+    }
+}

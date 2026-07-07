@@ -1,0 +1,442 @@
+@media print,
+(max-width: 1023px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --font_size_title_xl: 60px;
+    }
+
+
+    .swiper-button-next,
+    .swiper-button-prev
+    {
+        --swiper-navigation-top-offset: 150px;
+    }
+
+
+    .swiper-horizontal
+    {
+        .swiper-button-next
+        {
+            right: var(--swiper-navigation-sides-offset);
+        }
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        .row
+        {
+            flex-wrap: wrap;
+            gap: var(--inner_gap_l);
+        }
+
+
+        .info
+        {
+            order: 2;
+
+            width: 100%;
+        }
+
+
+        .logo
+        {
+            width: 132px;
+            min-width: 0;
+            height: 56px;
+        }
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block
+    {
+        .cols
+        {
+            --items_per_line: 1;
+            --gap_x: var(--inner_gap_l);
+            --gap_y: var(--inner_gap_l);
+        }
+
+
+        .gallery
+        {
+            .grid_row
+            {
+                --gap_x: var(--inner_gap_xs);
+                --gap_y: var(--inner_gap_xs);
+            }
+
+
+            .item
+            {
+                img
+                {
+                    height: 240px;
+                }
+            }
+        }
+
+
+        .columns
+        {
+            .grid_row
+            {
+                .three_per_line &,
+                .four_per_line &
+                {
+                    --items_per_line: 2;
+                }
+            }
+        }
+
+
+        .slider_info
+        {
+            .swiper-slide
+            {
+                .image,
+                .info
+                {
+                    width: 100%;
+                }
+
+
+                .image
+                {
+                    img
+                    {
+                        height: 300px;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        About block
+    -----------------*/
+    .about_block
+    {
+        .data
+        {
+            .info,
+            .desc
+            {
+                width: 100%;
+            }
+
+
+            .desc
+            {
+                margin-top: var(--inner_gap_l);
+
+                font-size: var(--font_size_s);
+            }
+        }
+
+
+        .link
+        {
+            height: 148px;
+        }
+    }
+
+
+
+    /*--------------
+        Products
+    --------------*/
+    .products
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*------------------
+        Action block
+    ------------------*/
+    .action_block
+    {
+        .block_head
+        {
+            width: 100%;
+            max-width: 100%;
+            margin-bottom: var(--block_padding_xl);
+        }
+
+
+        .form
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*--------------
+        Articles
+    --------------*/
+    .articles
+    {
+        .categories
+        {
+            margin-bottom: var(--inner_gap_l);
+        }
+
+
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*------------------
+        Product info
+    ------------------*/
+    .product_info
+    {
+        .cont
+        {
+            gap: var(--inner_gap_l);
+        }
+
+
+        .image
+        {
+            width: calc(100% - 300px - var(--inner_gap_l));
+        }
+
+
+        .data
+        {
+            width: 300px;
+        }
+
+
+        .buy
+        {
+            padding: var(--inner_gap_l);
+        }
+
+
+        .color
+        {
+            .options
+            {
+                label
+                {
+                    width: 53px;
+                }
+            }
+        }
+
+
+        .buy_btn
+        {
+            right: var(--inner_gap_l);
+            bottom: var(--inner_gap_l);
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .item
+        {
+            .name
+            {
+                font-size: var(--font_size_s);
+            }
+
+
+            .desc
+            {
+                font-size: var(--font_size_xs);
+                line-height: 140%;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Series
+    ------------*/
+    .series
+    {
+        .item
+        {
+            .type
+            {
+                top: var(--inner_gap);
+
+                font-size: var(--font_size_s);
+            }
+
+
+            .name
+            {
+                font-size: var(--font_size_s);
+
+
+                span
+                {
+                    font-size: var(--font_size_title_s);
+                }
+            }
+
+
+            .thumb
+            {
+                height: 300px;
+
+                aspect-ratio: auto;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Info block
+    ----------------*/
+    .info_block
+    {
+        .text_block
+        {
+            padding-top: 0;
+        }
+    }
+
+
+
+    /*-----------------------
+        Flexible ceramics
+    -----------------------*/
+    .flexible_ceramics
+    {
+        .data
+        {
+            width: 100%;
+        }
+
+
+        .images
+        {
+            width: 100%;
+            margin-top: var(--block_padding_xl);
+        }
+    }
+
+
+
+    /*-----------------
+        Application
+    -----------------*/
+    .application
+    {
+        .block_head
+        {
+            .title
+            {
+                font-size: 72px;
+            }
+        }
+
+
+        .item
+        {
+            gap: var(--inner_gap_l);
+
+
+            .desc
+            {
+                font-size: var(--font_size_s);
+            }
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .catalog
+        {
+            width: 100%;
+            margin-top: var(--block_padding_xl);
+        }
+
+
+        .official_dealer
+        {
+            align-content: center;
+            align-items: center;
+            flex-direction: row;
+
+
+            .image
+            {
+                margin-bottom: var(--inner_gap_s);
+            }
+        }
+
+
+        .divider
+        {
+            display: block;
+        }
+
+
+        .legal
+        {
+            gap: var(--block_padding_xxl);
+        }
+    }
+
+
+    /*----------------------
+        PopUp - Feedback
+    ----------------------*/
+    #feedback_modal
+    {
+        .block_head
+        {
+            width: 100%;
+            max-width: none;
+            margin-bottom: var(--block_padding_xl);
+        }
+
+
+        .form
+        {
+            width: 100%;
+        }
+    }
+}

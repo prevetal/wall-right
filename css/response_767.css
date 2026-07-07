@@ -1,0 +1,585 @@
+@media (max-width: 767px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 20px;
+        --font_size_title_xl: 30px;
+        --font_size_title_l: 28px;
+        --font_size_title: 24px;
+        --font_size_title_s: 22px;
+        --outside_gap_l: 72px;
+        --outside_gap: 60px;
+        --block_padding_xxl: 40px;
+        --block_padding_xl: 32px;
+        --block_padding_l: 28px;
+        --block_padding: 24px;
+        --block_padding_s: 20px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        padding-block: var(--inner_gap);
+
+
+        &:before
+        {
+            width: 30px;
+
+            border-width: 8px;
+        }
+
+
+        .cont
+        {
+            height: auto;
+        }
+
+
+        .logo
+        {
+            gap: var(--inner_gap_xxs);
+
+            font-size: 8px;
+
+
+            img
+            {
+                width: 68px;
+                height: 33px;
+            }
+        }
+
+
+        .btns
+        {
+            margin-right: 0;
+        }
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        .breadcrumbs
+        {
+            gap: var(--inner_gap_xxs);
+
+            font-size: 8px;
+
+
+            .sep
+            {
+                width: 4px;
+            }
+        }
+
+
+        .page_title
+        {
+            font-size: var(--font_size_title_l);
+        }
+
+
+        .logo
+        {
+            width: 108px;
+            height: 44px;
+        }
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head
+    {
+        .title
+        {
+            font-size: var(--font_size_title_l);
+        }
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block
+    {
+        font-size: var(--font_size_s);
+
+
+        blockquote,
+        q
+        {
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-block: var(--inner_gap_l);
+            padding-inline: calc(var(--cont_padding) - 5px) var(--cont_padding);
+
+            border-width: 5px;
+        }
+
+
+        .gallery
+        {
+            .grid_row
+            {
+                & > *,
+                & > *.l_size,
+                & > *.s_size
+                {
+                    --width_multiplier: 6;
+                }
+            }
+        }
+
+
+        .columns
+        {
+            .grid_row
+            {
+                .two_per_line &,
+                .three_per_line &,
+                .four_per_line &
+                {
+                    --items_per_line: 1;
+                }
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .cont
+        {
+            height: auto;
+            min-height: 550px;
+            padding-block: calc(60px + var(--block_padding_xxl) * 2) calc(60px + var(--block_padding_xxl));
+        }
+
+
+        .title
+        {
+            font-size: var(--font_size_title);
+        }
+
+
+        .desc
+        {
+            font-size: var(--font_size_xs);
+        }
+
+
+        .link
+        {
+            width: 312px;
+        }
+    }
+
+
+
+    /*-----------------
+        About block
+    -----------------*/
+    .about_block
+    {
+        .data
+        {
+            .info
+            {
+                .sub_title
+                {
+                    font-size: var(--font_size_s);
+                }
+            }
+        }
+
+
+        .link
+        {
+            height: 108px;
+        }
+    }
+
+
+
+    /*--------------
+        Products
+    --------------*/
+    .products
+    {
+        .top
+        {
+            margin-bottom: var(--inner_gap);
+
+
+            .count
+            {
+                font-size: var(--font_size_xs);
+            }
+        }
+
+
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+    }
+
+
+
+    /*--------------
+        Articles
+    --------------*/
+    .articles
+    {
+        .categories
+        {
+            & > *,
+            a
+            {
+                width: 100%;
+            }
+        }
+
+
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+    }
+
+
+
+    /*------------------
+        Article info
+    ------------------*/
+    .article_info
+    {
+        .cont
+        {
+            padding-inline: 0;
+        }
+
+
+        .data
+        {
+            padding-block: var(--outside_gap);
+            padding-inline: var(--cont_padding);
+        }
+
+
+        .action_block
+        {
+            padding-block: var(--outside_gap);
+            padding-inline: var(--cont_padding);
+        }
+    }
+
+
+
+    /*------------------
+        Product info
+    ------------------*/
+    .product_info
+    {
+        .image,
+        .data
+        {
+            width: 100%;
+        }
+
+
+        .buy
+        {
+            padding: var(--inner_gap);
+        }
+
+
+        .product_name
+        {
+            font-size: var(--font_size_title_l);
+        }
+
+
+        .color
+        {
+            .options
+            {
+                label
+                {
+                    width: 57px;
+                }
+            }
+        }
+
+
+        .amount_wrap
+        {
+            .price
+            {
+                width: 100%;
+                margin-right: 0;
+                margin-bottom: var(--inner_gap_xs);
+            }
+        }
+
+
+        .buy_btn
+        {
+            position: relative;
+            right: 0;
+            bottom: 0;
+
+            width: 100%;
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+            --gap_y: var(--inner_gap_l);
+        }
+
+
+        .item
+        {
+            gap: var(--inner_gap_xxs);
+
+            padding-left: 40px;
+
+
+            &:before
+            {
+                width: 24px;
+            }
+        }
+    }
+
+
+
+    /*-------------------------
+        Product description
+    -------------------------*/
+    .product_description
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+            --gap_y: var(--inner_gap);
+        }
+
+
+        .image
+        {
+            img
+            {
+                height: 300px;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Series
+    ------------*/
+    .series
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+            --gap_x: var(--inner_gap_s);
+            --gap_y: var(--inner_gap_s);
+        }
+
+
+        .item
+        {
+            .type
+            {
+                top: var(--inner_gap_l);
+            }
+
+
+            .name
+            {
+                span
+                {
+                    font-size: var(--font_size_title_xl);
+                }
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Info block
+    ----------------*/
+    .info_block
+    {
+        .image
+        {
+            width: 100%;
+        }
+
+
+        .text_block
+        {
+            order: 2;
+
+            width: 100%;
+            margin-top: var(--inner_gap_l);
+        }
+    }
+
+
+
+    /*-----------------------
+        Flexible ceramics
+    -----------------------*/
+    .flexible_ceramics
+    {
+        .images
+        {
+            .grid_row
+            {
+                --items_per_line: 1;
+                --gap_x: var(--inner_gap_s);
+                --gap_y: var(--inner_gap_s);
+            }
+
+
+            .image
+            {
+                img
+                {
+                    height: 300px;
+                }
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        Application
+    -----------------*/
+    .application
+    {
+        .block_head
+        {
+            margin-bottom: 48px;
+
+
+            .title
+            {
+                font-size: var(--font_size_title_xl);
+            }
+        }
+
+
+        .grid_row
+        {
+            --items_per_line: 1;
+            --gap_y: var(--block_padding_xxl);
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .bottom
+        {
+            padding-block: var(--block_padding_xxl) var(--block_padding_l);
+
+
+            .cont
+            {
+                gap: var(--inner_gap_l);
+            }
+        }
+
+
+        .contacts
+        {
+            .phone
+            {
+                font-size: var(--font_size);
+            }
+        }
+
+
+        .links
+        {
+            .items
+            {
+                flex-direction: column;
+                gap: var(--inner_gap);
+            }
+        }
+
+
+        .col,
+        .legal
+        {
+            width: 100%;
+        }
+
+
+        .divider
+        {
+            display: none;
+        }
+    }
+
+
+    /*----------------------
+        PopUp - Feedback
+    ----------------------*/
+    #feedback_modal
+    {
+        .inner
+        {
+            padding: var(--inner_gap_l);
+        }
+
+
+        .block_head
+        {
+            .title
+            {
+                padding-right: 40px;
+            }
+        }
+    }
+}

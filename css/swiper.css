@@ -1,0 +1,86 @@
+.swiper-button-next,
+.swiper-button-prev
+{
+    transition: .2s linear;
+
+    background: var(--primary_color);
+
+    --swiper-navigation-top-offset: 50%;
+    --swiper-navigation-color: var(--light_color);
+    --swiper-navigation-size: 40px;
+    --swiper-navigation-sides-offset: var(--block_padding_s);
+
+
+    .icon
+    {
+        display: block;
+
+        width: 12px;
+        height: 18px;
+    }
+
+
+    @media (hover: hover) and (pointer: fine)
+    {
+        &:hover
+        {
+            background: var(--primary_color_h);
+        }
+    }
+}
+
+
+.swiper-horizontal
+{
+    .swiper-button-next
+    {
+        right: calc(420px + var(--block_padding) + var(--swiper-navigation-sides-offset));
+
+
+        .icon
+        {
+            transform: rotate(180deg);
+        }
+    }
+}
+
+
+.swiper-pagination
+{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--inner_gap_s);
+
+    pointer-events: none;
+
+    --swiper-pagination-bottom: 0;
+    --swiper-pagination-bullet-inactive-color: var(--grey_color);
+    --swiper-pagination-bullet-hover-color: var(--secondary_color);
+    --swiper-pagination-bullet-active-color: var(--primary_color);
+
+
+    .swiper-pagination-bullet
+    {
+        transition: background .2s linear;
+        pointer-events: auto;
+
+        --swiper-pagination-bullet-height: 8px;
+        --swiper-pagination-bullet-width: 8px;
+        --swiper-pagination-bullet-inactive-opacity: 1;
+        --swiper-pagination-bullet-border-radius: 50%;
+
+
+        &:hover
+        {
+            background: var(--swiper-pagination-bullet-hover-color);
+        }
+
+        &.active
+        {
+            background: var(--swiper-pagination-bullet-active-color);
+        }
+    }
+}
