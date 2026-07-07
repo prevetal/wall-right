@@ -516,28 +516,28 @@ header
 
         .btn
         {
+            display: inline-block;
+
             transition: color .2s linear;
+            vertical-align: top;
+            text-decoration: none;
+
+            color: currentColor;
 
 
             .icon
             {
-                &,
-                img
-                {
-                    display: block;
-                }
+                display: block;
 
 
-                .search_btn &,
-                .search_btn & img
+                .search_btn &
                 {
                     width: 22px;
                     height: 21px;
                 }
 
 
-                .cart_btn &,
-                .cart_btn & img
+                .cart_btn &
                 {
                     width: 33px;
                     height: 24px;

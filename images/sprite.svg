@@ -2,6 +2,12 @@
   <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18" id="ic_arr_hor">
     <path d="M11.1617 15.204L4.74632 8.78857L11.1617 2.37316L8.78857 0L0 8.78857L8.78858 17.5771L11.1617 15.204Z" fill="currentColor"></path>
   </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 74" id="ic_cart">
+    <path d="M3 3H15L28 33" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M28 33H95V53H28V33Z" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M41 71C44.3137 71 47 68.3137 47 65C47 61.6863 44.3137 59 41 59C37.6863 59 35 61.6863 35 65C35 68.3137 37.6863 71 41 71Z" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M82 71C85.3137 71 88 68.3137 88 65C88 61.6863 85.3137 59 82 59C78.6863 59 76 61.6863 76 65C76 68.3137 78.6863 71 82 71Z" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
   <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 11" id="ic_check">
     <path d="M1.04492 3.40877L5.84492 8.07544L13.0449 1.07544" stroke="currentColor" stroke-width="3"></path>
   </symbol>
