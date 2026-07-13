@@ -75,6 +75,17 @@ document.addEventListener('DOMContentLoaded', function() {
 	})
 
 
+	// Zoom images
+	Fancybox.bind('.fancy_img', {
+		Image: {
+			zoom: false
+		},
+		Thumbs: {
+			autoStart: false
+		}
+	})
+
+
 	// Product options
 	$('.product_info .options input').change(function() {
 		const name = $(this).data('option-name'),

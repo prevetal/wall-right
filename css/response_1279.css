@@ -65,6 +65,12 @@
         }
 
 
+        .cont
+        {
+            height: 100px;
+        }
+
+
         .logo
         {
             gap: var(--inner_gap_xs);
@@ -88,7 +94,7 @@
         {
             gap: var(--inner_gap_l);
 
-            margin-right: var(--inner_gap_l);
+            margin-right: var(--inner_gap);
 
 
             .btn

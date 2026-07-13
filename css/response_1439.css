@@ -35,12 +35,6 @@
     ------------*/
     header
     {
-        .cont
-        {
-            height: 100px;
-        }
-
-
         .logo
         {
             img
@@ -51,15 +45,10 @@
         }
 
 
-        .btns
-        {
-            margin-right: calc(224px + var(--block_padding));
-        }
-
-
         .calc_btn
         {
             width: 248px;
+            height: 100px;
 
 
             &:before

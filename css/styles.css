@@ -15,7 +15,7 @@
     --custom_scroll_height: 10px;
     --custom_scroll_border_radius: 0;
     --custom_scroll_scrollbar_color: var(--bg);
-    --custom_scroll_scrollbar_thumb_color: var(--primary_color);
+    --custom_scroll_scrollbar_thumb_color: var(--dark_color);
     --primary_color: #41b38a;
     --primary_color_h: #2ea278;
     --dark_color: #000;
@@ -362,6 +362,8 @@ header
     border-bottom: 2px solid #f1f1f1;
     background: var(--bg);
 
+    --content_width: 100%;
+
 
     &.absolute
     {
@@ -405,8 +407,6 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
-
-        height: 121px;
     }
 
 
@@ -511,8 +511,6 @@ header
         justify-content: flex-start;
         gap: var(--inner_gap);
 
-        margin-right: 258px;
-
 
         .btn
         {
@@ -528,23 +526,6 @@ header
             &.mob_menu_btn
             {
                 display: none;
-
-                anchor-name: --mob_menu_btn;
-
-
-                &.active
-                {
-                    .icon
-                    {
-                        display: none;
-                    }
-
-
-                    .icon + .icon
-                    {
-                        display: block;
-                    }
-                }
             }
 
 
@@ -575,12 +556,6 @@ header
             }
 
 
-            .icon + .icon
-            {
-                display: none;
-            }
-
-
             @media (hover: hover) and (pointer: fine)
             {
                 &:hover
@@ -594,15 +569,15 @@ header
 
     .calc_btn
     {
-        position: absolute;
-        top: 0;
-        right: 0;
+        position: relative;
 
         overflow: hidden;
 
         width: 254px;
         max-width: 100%;
-        height: 100%;
+        height: 121px;
+        margin-right: calc(var(--cont_padding) * -1);
+        margin-left: var(--block_padding_s);
 
         font-size: var(--font_size_xxs);
         font-weight: 700;
@@ -685,40 +660,116 @@ header
 ---------------------*/
 .mob_menu_modal
 {
-    position: absolute;
-    top: anchor(bottom);
-    left: calc(anchor(right) - 335px);
+    position: fixed;
+    top: 0;
+    left: 0;
 
     display: none;
     flex-direction: column;
-    gap: 48px;
 
-    width: 335px;
-    margin-top: var(--inner_gap_xl);
-    padding: var(--inner_gap_xl);
+    width: 292px;
+    height: 100%;
 
     z-index: 10;
-    transition: opacity .2s linear, display .2s allow-discrete;
+    transition: transform .2s linear, opacity .2s linear, display .2s allow-discrete;
+    transform: translateX(-100%);
 
     opacity: 0;
     border: none;
     border-radius: var(--border_radius);
     background: var(--light_color);
 
-    position-anchor: --mob_menu_btn;
+
+    &::backdrop
+    {
+        background: rgba(0, 0, 0, .70);
+    }
 
 
     &:popover-open
     {
         display: flex;
 
+        transform: translateX(0);
+
         opacity: 1;
+
+
+        @starting-style
+        {
+            transform: translateX(-100%);
+
+            opacity: 0;
+        }
     }
 
 
-    @starting-style
+    .logo
     {
-        opacity: 0;
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: var(--inner_gap_xxs);
+
+        padding-block: var(--inner_gap);
+        padding-inline: var(--inner_gap_xl);
+
+        font-size: 8px;
+        line-height: 140%;
+
+        text-decoration: none;
+
+        color: currentColor;
+        border-bottom: 1px solid #f1f1f1;
+
+
+        img
+        {
+            display: block;
+
+            width: 68px;
+            height: 33px;
+        }
+    }
+
+
+    .close_btn
+    {
+        position: absolute;
+        top: 14px;
+        right: var(--inner_gap_xs);
+
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        width: 48px;
+
+        aspect-ratio: 1 / 1;
+
+
+        .icon
+        {
+            display: block;
+
+            width: 20px;
+
+            aspect-ratio: 1 / 1;
+        }
+    }
+
+
+    .data
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+
+        padding: var(--inner_gap_xl);
     }
 
 
@@ -726,7 +777,7 @@ header
     {
         display: flex;
         flex-direction: column;
-        gap: var(--inner_gap);
+        gap: var(--inner_gap_xs);
 
 
         .item
@@ -745,7 +796,7 @@ header
                 justify-content: center;
                 gap: var(--inner_gap_xs);
 
-                font-size: var(--font_size_s);
+                font-size: var(--font_size_xs);
                 font-weight: 700;
                 line-height: 150%;
 
@@ -785,7 +836,8 @@ header
         flex-wrap: wrap;
         justify-content: center;
 
-        width: 100%;
+        width: 214px;
+        max-width: 100%;
         height: 60px;
 
         font-size: var(--font_size_s);
@@ -2102,6 +2154,9 @@ header
 --------------*/
 .products
 {
+    --content_width: 100%;
+
+
     &.border_top
     {
         padding-top: var(--block_padding_xl);
@@ -2239,7 +2294,17 @@ header
 
         width: calc(100% - 800px);
 
-        background: var(--bg_grey);
+        text-decoration: none;
+
+        color: currentColor;
+
+
+        .thumb
+        {
+            display: block;
+
+            background: var(--bg_grey);
+        }
 
 
         img

@@ -27,6 +27,7 @@
 		<link rel="stylesheet" href="css/reset.css">
 		<link rel="stylesheet" href="css/swiper-bundle.min.css">
 		<link rel="stylesheet" href="css/swiper.css">
+		<link rel="stylesheet" href="css/fancybox.css">
 		<link rel="stylesheet" href="css/styles.css">
 		<link rel="stylesheet" href="css/fonts.css">
 
@@ -86,8 +87,6 @@
 
 							<button class="btn mob_menu_btn" popovertarget="mob_menu_modal">
 								<svg class="icon"><use xlink:href="images/sprite.svg#ic_menu"></use></svg>
-
-								<svg class="icon"><use xlink:href="images/sprite.svg#ic_close"></use></svg>
 							</button>
 						</div>
 
@@ -99,37 +98,49 @@
 
 
 				<section class="mob_menu_modal" id="mob_menu_modal" popover>
-					<div class="menu">
-						<div class="item">
-							<a href="/">
-								<span>Каталог</span>
-							</a>
-						</div>
+					<button class="close_btn" popovertarget="mob_menu_modal" popovertargetaction="hide">
+						<svg class="icon"><use xlink:href="images/sprite.svg#ic_close"></use></svg>
+					</button>
 
-						<div class="item">
-							<a href="/">
-								<span>О бренде</span>
-							</a>
-						</div>
+					<div class="logo">
+						<img src="images/logo.svg" alt="">
 
-						<div class="item">
-							<a href="/">
-								<span>Дизайнерам</span>
-							</a>
-						</div>
-
-						<div class="item">
-							<a href="/">
-								<span>Контакты</span>
-
-								<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
-							</a>
-						</div>
+						<span>Современные<br> настенные<br> покрытия</span>
 					</div>
 
-					<button class="calc_btn" data-modal="feedback_modal" data-open-modal>
-						<span>Расчитать</span>
-					</button>
+					<div class="data">
+						<div class="menu">
+							<div class="item">
+								<a href="/">
+									<span>Каталог</span>
+								</a>
+							</div>
+
+							<div class="item">
+								<a href="/">
+									<span>О бренде</span>
+								</a>
+							</div>
+
+							<div class="item">
+								<a href="/">
+									<span>Дизайнерам</span>
+								</a>
+							</div>
+
+							<div class="item">
+								<a href="/">
+									<span>Контакты</span>
+
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+								</a>
+							</div>
+						</div>
+
+						<button class="calc_btn" data-modal="feedback_modal" data-open-modal>
+							<span>Расчитать</span>
+						</button>
+					</div>
 				</section>
 
 
@@ -359,6 +370,7 @@
 		<script src="js/jquery-3.7.1.min.js"></script>
 		<script src="js/functions.js"></script>
 		<script src="js/swiper-bundle.min.js"></script>
+		<script src="js/fancybox.js"></script>
 		<script src="js/maska.min.js"></script>
 		<script src="js/scripts.js"></script>
 	</body>
